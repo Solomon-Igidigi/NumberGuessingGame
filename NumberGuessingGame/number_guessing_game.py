@@ -19,7 +19,7 @@ def number_guessing_game():
         max_attempts = 10
         attempts = 0
 
-        print(f"\nI'm thinking of a number between {min_num} and {max_num}.")
+        print(f"\n I'm thinking of a number between {min_num} and {max_num}.")
         print(f"You have {max_attempts} attempts to guess it.\n")
 
         while attempts < max_attempts:
